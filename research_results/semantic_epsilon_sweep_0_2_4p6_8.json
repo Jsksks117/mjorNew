@@ -1,0 +1,50 @@
+[
+  {
+    "epsilon": 0.0,
+    "target_table": "customers",
+    "target_col": "loyalty_tier",
+    "avg_ks_score": 0.24531250000000002,
+    "avg_fk_violation_rate": 0.0,
+    "avg_cardinality_error": 0.0,
+    "tstr_accuracy": 0.8541666666666666,
+    "tstr_auc": 0.9218944029527555,
+    "mean_dcr": 1.9521485730778956,
+    "mia_auc": 1.0
+  },
+  {
+    "epsilon": 2.0,
+    "target_table": "customers",
+    "target_col": "loyalty_tier",
+    "avg_ks_score": 0.22135416666666666,
+    "avg_fk_violation_rate": 0.0,
+    "avg_cardinality_error": 0.0,
+    "tstr_accuracy": 0.84375,
+    "tstr_auc": 0.9199634188592998,
+    "mean_dcr": 1.9842265694415169,
+    "mia_auc": 1.0
+  },
+  {
+    "epsilon": 4.6,
+    "target_table": "customers",
+    "target_col": "loyalty_tier",
+    "avg_ks_score": 0.26588541666666665,
+    "avg_fk_violation_rate": 0.0,
+    "avg_cardinality_error": 0.0,
+    "tstr_accuracy": 0.8541666666666666,
+    "tstr_auc": 0.9631638938017656,
+    "mean_dcr": 1.943900480784269,
+    "mia_auc": 1.0
+  },
+  {
+    "epsilon": 8.0,
+    "target_table": "customers",
+    "target_col": "loyalty_tier",
+    "avg_ks_score": 0.28880208333333335,
+    "avg_fk_violation_rate": 0.0,
+    "avg_cardinality_error": 0.0,
+    "tstr_accuracy": 0.84375,
+    "tstr_auc": 0.9308438785555491,
+    "mean_dcr": 1.9505248107453859,
+    "mia_auc": 1.0
+  }
+]

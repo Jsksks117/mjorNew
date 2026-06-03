@@ -1,0 +1,102 @@
+{
+  "tables": {
+    "airports": {
+      "rows": 16,
+      "columns": [
+        "id",
+        "region",
+        "hub_score",
+        "capacity"
+      ]
+    },
+    "passengers": {
+      "rows": 1400,
+      "columns": [
+        "id",
+        "home_region",
+        "loyalty_tier",
+        "age_group",
+        "income_band"
+      ]
+    },
+    "flights": {
+      "rows": 720,
+      "columns": [
+        "id",
+        "airport_id",
+        "departure_slot",
+        "route_band",
+        "distance_km",
+        "delay_risk"
+      ]
+    },
+    "tickets": {
+      "rows": 1400,
+      "columns": [
+        "id",
+        "passenger_id",
+        "flight_id",
+        "fare_class",
+        "purchase_channel",
+        "seat_zone",
+        "ticket_price"
+      ]
+    },
+    "baggage": {
+      "rows": 1400,
+      "columns": [
+        "id",
+        "ticket_id",
+        "weight",
+        "oversize",
+        "fare_class",
+        "purchase_channel",
+        "loyalty_tier",
+        "distance_band",
+        "is_priority"
+      ]
+    },
+    "claims": {
+      "rows": 520,
+      "columns": [
+        "id",
+        "baggage_id",
+        "claim_type",
+        "claim_amount",
+        "resolved"
+      ]
+    }
+  },
+  "relationships": [
+    [
+      "airports",
+      "id",
+      "flights",
+      "airport_id"
+    ],
+    [
+      "passengers",
+      "id",
+      "tickets",
+      "passenger_id"
+    ],
+    [
+      "flights",
+      "id",
+      "tickets",
+      "flight_id"
+    ],
+    [
+      "tickets",
+      "id",
+      "baggage",
+      "ticket_id"
+    ],
+    [
+      "baggage",
+      "id",
+      "claims",
+      "baggage_id"
+    ]
+  ]
+}

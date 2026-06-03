@@ -1,0 +1,127 @@
+{
+  "tables": {
+    "regions": {
+      "rows": 8,
+      "columns": [
+        "region_code",
+        "region_group",
+        "avg_income_band",
+        "market_density"
+      ]
+    },
+    "stores": {
+      "rows": 24,
+      "columns": [
+        "store_code",
+        "region_code",
+        "store_format",
+        "staff_count",
+        "online_share"
+      ]
+    },
+    "customers": {
+      "rows": 320,
+      "columns": [
+        "customer_code",
+        "home_region_code",
+        "preferred_store_code",
+        "loyalty_tier",
+        "age_band",
+        "spend_band"
+      ]
+    },
+    "products": {
+      "rows": 64,
+      "columns": [
+        "sku",
+        "category_code",
+        "price_band",
+        "margin_band",
+        "seasonality"
+      ]
+    },
+    "orders": {
+      "rows": 480,
+      "columns": [
+        "order_no",
+        "customer_code",
+        "store_code",
+        "order_channel",
+        "order_value",
+        "priority_flag"
+      ]
+    },
+    "order_items": {
+      "rows": 960,
+      "columns": [
+        "item_no",
+        "order_no",
+        "sku",
+        "quantity",
+        "discount_band",
+        "item_value"
+      ]
+    },
+    "shipments": {
+      "rows": 480,
+      "columns": [
+        "shipment_no",
+        "order_no",
+        "shipping_region_code",
+        "carrier_code",
+        "expedited_flag",
+        "transit_days"
+      ]
+    }
+  },
+  "relationships": [
+    [
+      "regions",
+      "region_code",
+      "stores",
+      "region_code"
+    ],
+    [
+      "regions",
+      "region_code",
+      "customers",
+      "home_region_code"
+    ],
+    [
+      "stores",
+      "store_code",
+      "customers",
+      "preferred_store_code"
+    ],
+    [
+      "customers",
+      "customer_code",
+      "orders",
+      "customer_code"
+    ],
+    [
+      "stores",
+      "store_code",
+      "orders",
+      "store_code"
+    ],
+    [
+      "orders",
+      "order_no",
+      "order_items",
+      "order_no"
+    ],
+    [
+      "products",
+      "sku",
+      "order_items",
+      "sku"
+    ],
+    [
+      "orders",
+      "order_no",
+      "shipments",
+      "order_no"
+    ]
+  ]
+}

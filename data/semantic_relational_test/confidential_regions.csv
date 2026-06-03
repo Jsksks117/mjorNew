@@ -1,0 +1,9 @@
+region_code,region_group,avg_income_band,market_density
+RG001,north,2,61
+RG002,west,1,30
+RG003,east,3,87
+RG004,south,5,56
+RG005,south,4,60
+RG006,west,4,49
+RG007,north,4,34
+RG008,east,4,94

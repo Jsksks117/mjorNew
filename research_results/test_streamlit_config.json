@@ -1,0 +1,93 @@
+{
+  "marginal": {
+    "customers": {
+      "JSD_customer_code": 0.0,
+      "JSD_home_region_code": 0.034826161669407885,
+      "JSD_preferred_store_code": 0.05102542982065672,
+      "JSD_loyalty_tier": 0.6931471805599454,
+      "JSD_age_band": 0.01691317678977522,
+      "JSD_spend_band": 0.007835062113529578
+    },
+    "order_items": {
+      "JSD_item_no": 0.0,
+      "JSD_order_no": 0.1030661590610169,
+      "JSD_sku": 0.019467904200472397,
+      "JSD_quantity": 0.0012925185103251913,
+      "JSD_discount_band": 0.0027111012662678347,
+      "KS_item_value": 0.0875
+    },
+    "orders": {
+      "JSD_order_no": 0.0,
+      "JSD_customer_code": 0.11593714356606943,
+      "JSD_store_code": 0.013695174352226447,
+      "JSD_order_channel": 0.020124602774696077,
+      "KS_order_value": 0.14375,
+      "JSD_priority_flag": 0.04790296448580644
+    },
+    "products": {
+      "JSD_sku": 0.0,
+      "JSD_category_code": 0.006149076622410821,
+      "JSD_price_band": 0.01147309036125066,
+      "JSD_margin_band": 0.023246715271129426,
+      "JSD_seasonality": 0.012732088725512236
+    },
+    "regions": {
+      "JSD_region_code": 0.0,
+      "JSD_region_group": 0.016911037784302696,
+      "JSD_avg_income_band": 0.08050430345880055,
+      "JSD_market_density": 0.10788077716941791
+    },
+    "shipments": {
+      "JSD_shipment_no": 0.0,
+      "JSD_order_no": 0.18199098260266355,
+      "JSD_shipping_region_code": 0.011695672343208452,
+      "JSD_carrier_code": 0.012044871591023854,
+      "JSD_expedited_flag": 0.0651649488047169,
+      "JSD_transit_days": 0.06760510412617471
+    },
+    "stores": {
+      "JSD_store_code": 0.0,
+      "JSD_region_code": 0.01785107020625154,
+      "JSD_store_format": 0.005808080128087867,
+      "KS_staff_count": 0.5416666666666666,
+      "KS_online_share": 0.20833333333333334
+    }
+  },
+  "relational": {
+    "orders->order_items_FK_violation_rate": 0.0,
+    "orders->order_items_cardinality_ratio": 1.0,
+    "customers->orders_FK_violation_rate": 0.0,
+    "customers->orders_cardinality_ratio": 1.0,
+    "stores->orders_FK_violation_rate": 0.0,
+    "stores->orders_cardinality_ratio": 1.0,
+    "orders->shipments_FK_violation_rate": 0.0,
+    "orders->shipments_cardinality_ratio": 1.0,
+    "regions->stores_FK_violation_rate": 0.0,
+    "regions->stores_cardinality_ratio": 1.0,
+    "products->order_items_FK_violation_rate": 0.0,
+    "products->order_items_cardinality_ratio": 1.0,
+    "regions->customers_FK_violation_rate": 0.0,
+    "regions->customers_cardinality_ratio": 1.0,
+    "stores->customers_FK_violation_rate": 0.0,
+    "stores->customers_cardinality_ratio": 1.0,
+    "regions->shipments_FK_violation_rate": 0.0,
+    "regions->shipments_cardinality_ratio": 1.0
+  },
+  "tstr": {
+    "TSTR_Accuracy": 0.84375,
+    "TSTR_AUC": 0.9283978130946093
+  },
+  "privacy": {
+    "Mean_DCR_Euclidean": 1.983162558637104,
+    "Min_DCR_Euclidean": 1.4142135623730951,
+    "Membership_Inference_Attack_AUC": 1.0
+  },
+  "target_table": "customers",
+  "target_col": "loyalty_tier",
+  "tstr_error": null,
+  "summary": {
+    "average_fk_violation_rate": 0.0,
+    "average_cardinality_error": 0.0,
+    "average_ks_score": 0.2453125
+  }
+}
